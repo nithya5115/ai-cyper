@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container mt-4">
+
+<h2 class="text-center">Multi-Class Deep Learning IDS Results</h2>
+
+<h4 class="text-success text-center">
+Accuracy: {{ accuracy }}%
+</h4>
+
+<h5 class="text-primary text-center">
+Precision: {{ precision }}% |
+Recall: {{ recall }}% |
+F1 Score: {{ f1 }}%
+</h5>
+
+<div class="mt-4">
+{% for table in tables %}
+{{ table|safe }}
+{% endfor %}
+</div>
+
+<h3 class="mt-5 text-center">Attack Distribution</h3>
+<div class="text-center">
+<img src="/static/chart.png" class="img-fluid">
+</div>
+
+<h3 class="mt-5 text-center">Confusion Matrix</h3>
+<div class="text-center">
+<img src="/static/confusion_matrix.png" class="img-fluid">
+</div>
+
+<h3 class="mt-5 text-center">ROC Curve</h3>
+<div class="text-center">
+<img src="/static/roc_curve.png" class="img-fluid">
+</div>
+
+<br>
+<div class="text-center">
+<a href="/dashboard" class="btn btn-primary">Back</a>
+</div>
+
+</div>
+</body>
+</html>

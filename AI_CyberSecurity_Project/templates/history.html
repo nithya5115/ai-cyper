@@ -1,0 +1,18 @@
+<h2>Prediction History</h2>
+
+<table border="1">
+<tr>
+<th>Total</th>
+<th>Attacks</th>
+</tr>
+
+{% for r in records %}
+<tr>
+<td>{{ r.total_records }}</td>
+<td>{{ r.attacks_detected }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<a href="/">Back</a>
